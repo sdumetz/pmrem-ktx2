@@ -53,3 +53,7 @@ scene.background = texture; // optional
 1. `bin/pmrem-ktx2.mjs` serves `lib/page.mjs` and the installed `three` from a local HTTP server, and opens the page with puppeteer.
 2. The page loads each map with `HDRLoader` or `EXRLoader` (half-float, as a viewer would), runs `PMREMGenerator.fromEquirectangular()`, and posts the half-float atlas back.
 3. `lib/ktx2.mjs` packs it to RGB9E5 (`EXT_texture_shared_exponent` reference algorithm) and writes a KTX2 file with three's bundled `ktx-parse` and zstd level 19. Its header and data format descriptor match what KTX-Software's `ktx create --format E5B9G9R9_UFLOAT_PACK32 --zstd 19` writes, and `ktx validate` accepts the files.
+
+## License
+
+Apache-2.0, see [LICENSE](LICENSE).
