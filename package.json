@@ -1,0 +1,20 @@
+{
+  "name": "pmrem-ktx2",
+  "version": "0.1.0",
+  "description": "Pre-filter equirectangular HDR environment maps with three.js's PMREMGenerator and save them as RGB9E5 KTX2 CubeUV atlases",
+  "type": "module",
+  "bin": {
+    "pmrem-ktx2": "./bin/pmrem-ktx2.mjs"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "dependencies": {
+    "puppeteer": "^26.0.0",
+    "three": "0.184.0"
+  }
+}
